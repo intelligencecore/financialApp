@@ -16,29 +16,7 @@ struct MortgageView: View {
 	var body: some View {
 
 		ScrollView {
-			//			VStack(alignment: .leading, spacing: 20) {
-			//				Text("What is a mortgage?")
-			//					.font(.title2.bold())
-			//
-			//				Text("A mortgage is a specialized loan used to purchase or maintain a home, land, or other types of real estate, where the property itself serves as collateral. The borrower agrees to pay the lender back over a set period, typically 15 or 30 years, through regular payments divided into principal and interest. If the borrower fails to make these payments, the lender holds the legal right to seize the property through a process known as foreclosure.")
-			//					.font(.callout)
-			//					.foregroundStyle(.secondary)
-			//					.lineSpacing(4)
-			//					.padding()
-			//					.background(.black.opacity(0.05), in: .rect(cornerRadius: 14, style: .continuous))
-			//
-			//				Text("Check your rate and payment below")
-			//					.font(.headline)
-			//
-			//				calculatorCard
-			//
-			//				Text("Rates go up and down, so always check your own.")
-			//					.font(.footnote)
-			//					.foregroundStyle(.secondary)
-			//					.frame(maxWidth: .infinity)
-			//			}
-			//			.padding()
-
+			
 			VStack(alignment: .leading, spacing: 20) {
 				VStack(alignment: .leading, spacing: 12) {
 					Label("What is a mortgage?", systemImage: "house")
